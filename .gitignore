@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+ipch/
+*.aps
+
+# Build output (each project folder and the solution root)
+x64/
+x86/
+Debug/
+Release/
+[Bb]in/
+[Oo]bj/
+
+# Compiler / linker artifacts
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.idb
+*.tlog
+*.log
+*.ipdb
+*.iobj
+*.pch
+
+# Test / profiling output
+TestResults/
+*.psess
+*.vsp
+*.vspx
+
+# Generated data (e.g. output images from the filter)
+output/
+*.tmp
